@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8ec5ec"/>
+      <stop offset="32%" stop-color="#b4d9f2"/>
+      <stop offset="56%" stop-color="#ffd99a"/>
+      <stop offset="76%" stop-color="#f3eee8"/>
+      <stop offset="100%" stop-color="#172630"/>
+    </linearGradient>
+    <linearGradient id="slope" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#dbe7f0" stop-opacity="0.98"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#sky)"/>
+
+  <!-- Mountain silhouette from 2,940m (left) down to 1,810m (right) -->
+  <path d="M0 100 L140 126 L260 144 L360 176 L450 162 L530 198 L640 218 L760 236 L880 250 L1020 264 L1200 278 L1200 320 L0 320 Z" fill="url(#slope)"/>
+
+  <!-- Gold ski line -->
+  <path d="M48 92 C 135 104, 210 132, 310 154 C 370 168, 415 170, 445 152 C 470 138, 498 184, 560 202 C 670 226, 820 246, 1148 274"
+        fill="none" stroke="#d99a32" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Part I / Part II divider -->
+  <line x1="650" y1="24" x2="650" y2="296" stroke="#172630" stroke-opacity="0.25" stroke-dasharray="4 4"/>
+  <text x="48"  y="42" fill="#172630" font-size="11" font-weight="700" letter-spacing="1.5">PART I · THE FILM (40 s · 1100vh)</text>
+  <text x="672" y="42" fill="#172630" font-size="11" font-weight="700" letter-spacing="1.5">PART II · DOWN THE MOUNTAIN</text>
+
+  <!-- Key stops along the run -->
+  <g fill="#172630" font-size="10.5">
+    <circle cx="48"   cy="92"  r="5" fill="#d99a32" stroke="#fff" stroke-width="2"/>
+    <text x="48"  y="76" font-weight="700">2,940 m</text>
+    <text x="48"  y="124">Summit</text>
+
+    <circle cx="190"  cy="126" r="4" fill="#172630"/>
+    <text x="165" y="154">North face</text>
+
+    <circle cx="335"  cy="158" r="4" fill="#172630"/>
+    <text x="305" y="188">Drop in</text>
+
+    <circle cx="445"  cy="152" r="5.5" fill="#ffd26e" stroke="#172630" stroke-width="2"/>
+    <text x="415" y="132" font-weight="700">The jump</text>
+
+    <circle cx="560"  cy="202" r="4" fill="#172630"/>
+    <text x="530" y="232">Larch wood</text>
+
+    <circle cx="650"  cy="218" r="4.5" fill="#d99a32"/>
+    <text x="664" y="212" font-weight="700">2,150 m</text>
+    <text x="664" y="226">The kit</text>
+
+    <circle cx="785"  cy="240" r="4" fill="#172630"/>
+    <text x="762" y="268">2,040 m Story</text>
+
+    <circle cx="910"  cy="252" r="4" fill="#172630"/>
+    <text x="885" y="280">1,960 m Map</text>
+
+    <circle cx="1030" cy="264" r="4" fill="#172630"/>
+    <text x="1002" y="292">1,860 m Valley</text>
+
+    <circle cx="1148" cy="274" r="5" fill="#d99a32" stroke="#172630" stroke-width="2"/>
+    <text x="1148" y="256" text-anchor="end" fill="#fff" font-weight="700">1,810 m</text>
+    <text x="1148" y="302" text-anchor="end" font-weight="700">Valley station</text>
+  </g>
+</svg>
